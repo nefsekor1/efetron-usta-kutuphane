@@ -1,0 +1,6 @@
+*.key
+*.pem
+*.csv
+.env*
+*.efp
+*.efbackup.zip

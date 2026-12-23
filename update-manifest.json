@@ -1,0 +1,10 @@
+{
+  "version": "0.1.5",
+  "releasedAt": "2026-12-23T16:39:47.085Z",
+  "downloadUrl": "https://github.com/nefsekor1/efetron-usta-kutuphane/releases/download/v0.1.5/Efetron.Usta.Setup.0.1.5.exe",
+  "sha256": "aeb2cdbd784bbc0ad8a35819b9cd355db566a7ddfb2d1d59122f88edb154567f",
+  "releaseNotesTr": "Açılışta çökme sorunu düzeltildi. Çapraz köşe dolabı, buzdolabı bölümü ve bitiş dolapları eklendi.",
+  "minSupportedVersion": "0.1.0",
+  "keyId": "k1",
+  "signature": "hzSkKfSsoXeDhH0T0jmYvk89WVN9V7HhhlTqYmsNUQGkVYjI15wuzlw_-YHkYto7BPnswNe_N_Yzi1Ig98ZqDQ"
+}
